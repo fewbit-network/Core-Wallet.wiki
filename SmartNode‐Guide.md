@@ -71,7 +71,7 @@ Run the Quick Setup:
 On your desktop wallet debug console, run:  
 
 protx quick_setup "TXID" "INDEX" "YOUR.VPS.IP.V4:1155" "ADDRESS_FEE"  
-
+"ADDRESS_FEE" is an address in your wallet with balance > 0.1FBIT
 Example:  
 protx quick_setup "f212f7c9b4e08b44940de6b2c00ced16c4256d6d6f65d9ef23d26b3bdf961c70" "1" "XX.XX.XXX.XXX:1155" "FDcJdw3aJFrfEaaN5V6G8ZVUDhX5r2u3Pq"  
 
