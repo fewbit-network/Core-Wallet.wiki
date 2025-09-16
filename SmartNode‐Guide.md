@@ -12,7 +12,7 @@ sudo swapon /swapfile
 echo '/swapfile swap swap defaults 0 0' | sudo tee -a /etc/fstab  
 free -h  
 
-Secure VPS with Fail2Ban and install unzip:
+Secure VPS with Fail2Ban:
 
 sudo apt install fail2ban -y  
 sudo nano /etc/fail2ban/jail.local  
