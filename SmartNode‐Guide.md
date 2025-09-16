@@ -88,7 +88,7 @@ Ctrl+x, y, Enter
 
 ./fewbitd  
 
-# 10.Verify your Fewibit SmartNode:
+# 10.Verify your FewBit SmartNode:
 
 ./fewbit-cli smartnode status  
 
