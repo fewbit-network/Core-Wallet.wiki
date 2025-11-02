@@ -31,7 +31,7 @@ maxretry = 3
 sudo ufw default deny incoming  
 sudo ufw default allow outgoing  
 sudo ufw allow ssh  
-sudo ufw allow 1155  
+sudo ufw allow 1155/tcp
 sudo ufw enable  
 
 # 4.Download the FewBit Daemon:
