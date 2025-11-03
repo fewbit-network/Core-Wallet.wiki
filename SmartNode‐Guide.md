@@ -3,7 +3,7 @@
 
 This is a complete step-by-step guide to install and run a FewBit SmartNode using `protx quick_setup`.
 
-# 1.Deploy a VPS with Ubuntu 22.04, 2 vCPU, 1 GB RAM, 50+ GB SSD, public static IP and root SSH access. Enable swap (recommended for 2GB RAM):
+# 1.Deploy a VPS with Ubuntu 22.04, 2 vCPU, 1 GB RAM, 50+ GB SSD, public static IP and root SSH access. Enable swap (recommended for 3GB RAM):
 
 sudo dd if=/dev/zero of=/swapfile bs=1024 count=3M  
 sudo mkswap /swapfile  
