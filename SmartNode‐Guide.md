@@ -56,7 +56,7 @@ Wait for full sync (use `./fewbit-cli getblockchaininfo` to check)
 
 # 7. Prepare The Collateral Amount:  
 - Open your desktop wallet  
-- Send exactly 75000 FBIT to a new address  
+- Send exactly 100000 FBIT to a new address  
 - Wait for at least 1 confirmation  
 
 Get transaction data:
